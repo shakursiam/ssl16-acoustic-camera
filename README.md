@@ -4,6 +4,19 @@ The **SSL-16** is an integrated 16-channel acoustic camera system engineered for
 
 ---
 
+## Video Overview
+
+<p align="center">
+  <a href="https://youtu.be/5vDC-ugN82U">
+    <img src="docs/images/ssl16_reva_video_thumbnail.jpg" alt="SSL-16 Rev A video: specifications, signal flow on the real board and horn detection on the road" width="80%" />
+  </a>
+</p>
+<p align="center">
+  <em>6.5-minute overview of SSL-16 Rev A: specifications, signal flow on the real board, hardware verification and horn detection in the Dhaka road tests (20 December 2026). Click to watch on YouTube.</em>
+</p>
+
+---
+
 ## 3D Renders (Rev A)
 
 <p align="center">
